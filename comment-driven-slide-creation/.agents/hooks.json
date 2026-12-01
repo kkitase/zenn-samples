@@ -1,0 +1,16 @@
+{
+  "slide-safety-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command|read_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 .agents/hooks/guard.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
