@@ -4,4 +4,4 @@
 
 ## 一覧
 
-- [`comment-driven-slide-creation/`](./comment-driven-slide-creation/): 「[Antigravity で、コメント駆動のスライド作成](https://zenn.dev/kkitaseee/articles/b99019e709ffee)」のサンプル設定一式
+- [`comment-driven-slide-creation/`](./comment-driven-slide-creation/): 「[Google スライドをコメント駆動で直す Google Antigravity 実践ガイド](https://zenn.dev/kkitaseee/articles/b99019e709ffee)」のサンプル設定一式

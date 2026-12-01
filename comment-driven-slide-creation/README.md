@@ -13,4 +13,4 @@ Google Antigravity で Google スライドのコメント駆動編集を試す�
 
 1. Antigravity に公式プラグイン（Google Slides / Google Drive）を追加します（CLI なら `agy plugin install gslides` と `agy plugin install gdrive`）。
 2. このフォルダ（`comment-driven-slide-creation/`）内の `AGENTS.md` と `.agents/` をスライド作業用フォルダへコピーします。
-3. チャットで「5 分おきに `<スライドの URL>` のコメントを確認して、必要に応じて修正して」と指示します。
+3. チャットで「5 分おきに `<スライドの URL>` のコメントを確認して、必要に応じて修正して（最大 12 回まで）」と指示します。
